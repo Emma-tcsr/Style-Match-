@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Style Match</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="center-container">
+        <h1>Style Match!</h1>
+        <h2>
+            Take the quiz below about yourself and my website scans you and recommends the best colors for clothing, makeup, and jewelry (gold or silver). It also recommends clothing. Have fun with my website and take some recommendations to mind!
+        </h2>
+
+        <div class="image-row">
+            <img src="https://i.pinimg.com/736x/51/f7/db/51f7db97f8ba965dd9f8417378b4cfa3.jpg" />
+            <img src="https://cdn.shopify.com/s/files/1/0632/4168/3185/files/gold-silverjewelry2_600x600.webp?v=1658160083" />
+            <img src="https://www.nykaa.com/beauty-blog/wp-content/uploads/2024/09/festive-makeup-look-1.jpg" />
+            <img src="https://thumbs.dreamstime.com/b/stylish-beautiful-young-woman-hat-fashion-sunglasses-cute-lady-clothes-outfit-sketch-vector-illustration-104345991.jpg" />
+        </div>
+
+        <p>
+            This website analyzes you based on your quiz results. It recommends what clothing colors, makeup, and jewelry colors (gold or silver) suit you best. It also gives style tips based on your answers!
+        </p>
+
+        <form id="quizForm">
+            <div class="question">
+                <p>1. What is your price range for clothing?</p>
+                <label><input type="radio" name="q1" value="10" /> $10</label><br />
+                <label><input type="radio" name="q1" value="50" /> $50</label><br />
+                <label><input type="radio" name="q1" value="100" /> $100</label>
+            </div>
+
+            <div class="question">
+                <p>2. Are you an extrovert or an introvert?</p>
+                <input type="text" name="q2" id="person-type" />
+            </div>
+
+            <div class="question">
+                <p>3. What is your style?</p>
+                <label><input type="radio" name="q3" value="preppy" /> Preppy</label><br />
+                <label><input type="radio" name="q3" value="chic" /> Chic</label><br />
+                <label><input type="radio" name="q3" value="goth" /> Goth</label><br />
+                <label><input type="radio" name="q3" value="sporty" /> Sporty</label><br />
+                <label><input type="radio" name="q3" value="coquette" /> Coquette</label><br />
+                <label><input type="radio" name="q3" value="classic" /> Classic</label>
+            </div>
+
+            <div class="question">
+                <p>4. Do you wear makeup often?</p>
+                <label><input type="radio" name="q4" value="yes" /> Yes</label><br />
+                <label><input type="radio" name="q4" value="no" /> No</label>
+            </div>
+
+            <div class="question">
+                <p>5. What is your favorite color?</p>
+                <label><input type="radio" name="q5" value="red" /> Red</label><br />
+                <label><input type="radio" name="q5" value="orange" /> Orange</label><br />
+                <label><input type="radio" name="q5" value="yellow" /> Yellow</label><br />
+                <label><input type="radio" name="q5" value="green" /> Green</label><br />
+                <label><input type="radio" name="q5" value="blue" /> Blue</label><br />
+                <label><input type="radio" name="q5" value="purple" /> Purple</label><br />
+                <label><input type="radio" name="q5" value="pink" /> Pink</label>
+            </div>
+
+            <div class="question">
+                <p>6. What color is your hair?</p>
+                <label><input type="radio" name="q6" value="blonde" /> Blonde</label><br />
+                <label><input type="radio" name="q6" value="brown" /> Brown</label><br />
+                <label><input type="radio" name="q6" value="black" /> Black</label><br />
+                <label><input type="radio" name="q6" value="red" /> Red</label>
+            </div>
+
+            <button type="button" onclick="checkAnswers()">Submit</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+</body>
+</html>
